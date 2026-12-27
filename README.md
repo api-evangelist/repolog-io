@@ -64,23 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Repolog is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Repolog provides an AI‑powered SEO tool and comprehensive website audit platform. It offers free daily scans of a homepage, delivering ranked reports on SEO, performance metrics like Core Web Vitals, accessibility compliance, security checks, and AI readiness. Users can explore detailed fixes for each issue, access pricing plans, and integrate the service via its public API. The platform aims to help website owners improve search rankings, speed, and overall quality without requiring signup for the basic audit.
 
-**Areas:** Company
+**Areas:** Company · SEO · AI · WebsiteAudit · Analytics
 
 ## Repolog on APIs.io
 
 Everything profiled for Repolog is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/repolog-io/](https://apis.io/providers/repolog-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Repolog API](https://apis.io/apis/repolog-io/repolog-api/) — REST API for accessing Repolog scan data, website reports, and managing API keys.
+- [Repolog api reference API](https://apis.io/apis/repolog-io/api-reference-api/) — Repolog api reference API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-27); not the provider's own document.
+- [Repolog v1 API](https://apis.io/apis/repolog-io/v1-api/) — Repolog v1 API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Repolog Io Webhooks](https://apis.io/asyncapis/repolog-io/repolog-io-webhooks/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [GetApiV1WebsitesIdKeywordRunsResponse](https://apis.io/schemas/repolog-io/repolog-io-get-api-v1-websites-id-keyword-runs-response/)
+- [GetApiV1WebsitesIdKeywordsKeywordidResponse](https://apis.io/schemas/repolog-io/repolog-io-get-api-v1-websites-id-keywords-keywordid-response/)
+- [GetScansIdResponse](https://apis.io/schemas/repolog-io/repolog-io-get-scans-id-response/)
+- [GetUsageResponse](https://apis.io/schemas/repolog-io/repolog-io-get-usage-response/)
+- [GetWebsitesIdKeywordsResponse](https://apis.io/schemas/repolog-io/repolog-io-get-websites-id-keywords-response/)
+- [GetWebsitesIdPagesResponse](https://apis.io/schemas/repolog-io/repolog-io-get-websites-id-pages-response/)
+- [PatchApiV1WebsitesIdKeywordsKeywordidResponse](https://apis.io/schemas/repolog-io/repolog-io-patch-api-v1-websites-id-keywords-keywordid-response/)
+- [PatchWebsitesIdResponse](https://apis.io/schemas/repolog-io/repolog-io-patch-websites-id-response/)
+- [PostApiV1WebsitesIdKeywordRunsResponse](https://apis.io/schemas/repolog-io/repolog-io-post-api-v1-websites-id-keyword-runs-response/)
+- [PostApiV1WebsitesIdKeywordsResponse](https://apis.io/schemas/repolog-io/repolog-io-post-api-v1-websites-id-keywords-response/)
+- [PostWebsitesIdKeywordRunsResponse](https://apis.io/schemas/repolog-io/repolog-io-post-websites-id-keyword-runs-response/)
+- [PostWebsitesIdVerifyResponse](https://apis.io/schemas/repolog-io/repolog-io-post-websites-id-verify-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Repolog Io Context](https://apis.io/jsonld/repolog-io/repolog-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Repolog API Rules](https://apis.io/rules/repolog-io/repolog-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Repolog Authentication](https://apis.io/security/repolog-io/repolog-io-authentication/)
+- [Repolog Domain Security](https://apis.io/security/repolog-io/repolog-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Repolog Plans Pricing](https://apis.io/plans/repolog-io/repolog-io-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://repolog.io/)
+- [Documentation](https://repolog.io/docs)
+- [Getting started](https://repolog.io/docs/quickstart)
+- [API reference](https://repolog.io/llms.txt)
+- [Pricing](https://repolog.io/pricing.md)
+- [Blog](https://repolog.io/blog)
+- [Terms of service](https://repolog.io/terms)
+- [Privacy policy](https://repolog.io/privacy)
+- [GitHub](https://github.com/repolog)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/repolog-io/](https://apis.io/providers/repolog-io/).
+**Kin Score 1.8** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 4.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/repolog-io/](https://apis.io/providers/repolog-io/).
 
 ## How this profile is made
 
